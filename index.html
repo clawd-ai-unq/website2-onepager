@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Website2 — One Pager</title>
+  <meta name="description" content="Ein schlanker One-Pager (Website2)." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="container header">
+    <a class="brand" href="#top">Website2</a>
+    <nav class="nav">
+      <a href="#features">Features</a>
+      <a href="#about">Über</a>
+      <a class="btn" href="#contact">Kontakt</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="container hero">
+      <p class="kicker">One-Pager Template</p>
+      <h1>Eine kleine Website, die sofort gut aussieht.</h1>
+      <p class="lead">Minimal, schnell, ohne Build-Step. HTML + CSS + ein bisschen JS.</p>
+      <div class="cta">
+        <a class="btn" href="#features">Anschauen</a>
+        <button class="btn secondary" id="copyLink">Link kopieren</button>
+      </div>
+      <div class="card" aria-label="Status">
+        <div>
+          <div class="muted">Status</div>
+          <div class="big" id="status">Bereit</div>
+        </div>
+        <div>
+          <div class="muted">Zeit</div>
+          <div class="big" id="clock">--:--</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="container section">
+      <h2>Features</h2>
+      <ul class="grid">
+        <li class="panel">
+          <h3>Ohne Framework</h3>
+          <p>Einfach öffnen — fertig. Gut für schnelle Prototypen.</p>
+        </li>
+        <li class="panel">
+          <h3>Responsive</h3>
+          <p>Funktioniert auf Mobile & Desktop.</p>
+        </li>
+        <li class="panel">
+          <h3>Saubere Defaults</h3>
+          <p>Typografie, Abstände, Buttons, Cards.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="about" class="container section">
+      <h2>Über</h2>
+      <p>
+        Diese Seite ist ein neutraler Startpunkt. Passe Inhalte, Farben und Sections nach Bedarf an.
+      </p>
+      <div class="panel">
+        <p class="muted">Tipp</p>
+        <p>Wenn du Hosting willst: GitHub Pages / Netlify / Vercel (static) funktionieren sofort.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="container section">
+      <h2>Kontakt</h2>
+      <form class="panel" id="contactForm">
+        <label>
+          <span>Name</span>
+          <input name="name" autocomplete="name" placeholder="Dein Name" required />
+        </label>
+        <label>
+          <span>Nachricht</span>
+          <textarea name="message" rows="4" placeholder="Worum geht's?" required></textarea>
+        </label>
+        <button class="btn" type="submit">Senden</button>
+        <p class="muted small" id="formNote">(Demo — sendet nichts, bestätigt nur im Browser.)</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <span class="muted">© <span id="year"></span> Website2</span>
+    <a class="muted" href="#top">Nach oben</a>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
